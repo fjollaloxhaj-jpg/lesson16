@@ -1,0 +1,79 @@
+.gallery{
+    margin: 5px;
+    border: 3px solid #ccc;
+    width: 180px;
+    float: left;
+}
+
+.gallery img{
+    width: 100%;
+    height: auto;
+}
+
+.gallery:hover{
+    border: 3px solid black;
+}
+
+.desc{
+    padding: 15px;
+    text-align: center;
+}
+
+.sprite{
+    background-image: url("./image/image\ \(2\).jpg");
+    width: 500px;
+    height: 500px;
+    display: inline-block;
+    background-repeat: no-repeat;
+}
+
+.img1{
+    background-position: 0 0;
+}
+
+.img2{
+    background-position: -500px 0;
+}
+
+.img3{
+    background-position: 0 -500px;
+}
+
+.img4{
+    background-position: -500px -500px;
+}
+
+[readonly]{
+    background-color: blueviolet;
+    color: white;
+    border: 2px solid pink;
+}
+
+a[href="https://bitkosova.e-learning.cc/webapp/seminarroom/course/RADn0/Mmzvo/info"]{
+    color: pink;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+[class *="ds"]{
+    background-color:pink;
+}
+
+[id ~="ds"]{
+    color:blueviolet;
+    text-transform: uppercase;
+}
+
+[title^="blue"]{
+    border: 3px solid pink;
+}
+
+[class|="heading"]{
+    text-decoration: underline;
+    color: purple;
+}
+
+[placeholder$="name"]{
+    border: 2px solid purple;
+    background-color: pink;
+}
